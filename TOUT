@@ -1,0 +1,23 @@
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> </title>
+</head>
+<body bgcolor="F5FABE">
+
+<h1> Les rubans et les ballons </h1>
+
+<p> Le ruban :  Le Ruban permet à la gymnaste d’exprimer sa grâce dans des mouvements amples et précis. Il doit toujours être en mouvement. Sa manipulation demande une rapidité, une énergie du geste et une mise à distance du corps permanente.</p> 
+
+
+<p> Le ballon :Par sa forme et sa petite taille, le ballon est l’engin de prédilection des roulers qui peuvent se faire sur le sol ou sur toutes les parties du corps. Il reste un engin difficile à maîtriser car il ne doit pas être tenu ou grippé. Il est en symbiose avec le corps et permet d’exprimer la sensibilité de la gymnaste.</p>
+
+<table border="8" width="100%">
+	<tr> <td> Le ruban </td>   <td> Sa largeur est de 4 à 6 cm et sa longueur est de 6m minimum.  longueur entre 50 et 60 cm </td> <td> <img src="image cerceau.jfif" width="200" height="200"></td> </tr>
+	<tr> <td> Le ballon </td>   <td>  En caoutchouc ou en matière synthétique, le diamètre du ballon est  entre 18 et 20 cm. Son poids est de 400 g minimum </td> <td> <img src="image massues.png" width="200" height="200"></td> </tr>
+</table>
+
+<a href="index.html"> Retour à la page d'acceuil </a>
+</body>
+</html>
